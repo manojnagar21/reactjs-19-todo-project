@@ -13,7 +13,7 @@ function Todo() {
     }, []);
     const [title, setTitle] = useState("");
     const [description, setDescription] = useState("");
-    const [isCompleted, setIsCompleted] = useState(false);
+    const [isCompleted] = useState(false);
     const [updatedAt, setUpdatedAt] = useState(String);
     const [todoList, setTodoList] = useState<any[]>([]);
     const [searchTerm, setSearchTerm] = useState("")
