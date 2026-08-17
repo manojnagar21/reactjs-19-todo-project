@@ -1,0 +1,24 @@
+.todo-table {
+	border-collapse: collapse;
+	width: 100%;
+}
+
+
+.todo-table th,
+.todo-table td {
+	border: 1px solid black;
+	padding: 8px;
+	text-align: left;
+}
+
+.todo-table th {
+	background-color: green;
+}
+
+.action-button button {
+	margin: 2px;
+}
+#search {
+	float: right;
+	margin-bottom: 6px;
+}
